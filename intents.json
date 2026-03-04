@@ -1,0 +1,466 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "pattern": [
+        "Good Morning",
+        "Hi",
+        "Namaste",
+        "Namaskar",
+        "Hi there",
+        "Good to see you",
+        "Hello Titu",
+        "Howdy",
+        "Hola"
+      ],
+      "responses": [
+        "Namaste! How can I assist you today?",
+        "Namaskar! What can I do for you?",
+        "Hi there! How can I help you?",
+        "Good to see you! What do you need assistance with?",
+        "Hello Titu! How may I assist you?",
+        "Howdy! How can I help?",
+        "Hola! What can I do for you?"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "pattern": [
+        "Thank you",
+        "Thanks",
+        "Appreciate it",
+        "Gracias",
+        "Dhanyavad",
+        "Shukriya"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Glad I could help!",
+        "Anytime!",
+        "De nada!",
+        "Koi baat nahi!",
+        "My pleasure!"
+      ]
+    },
+    {
+      "tag": "apology",
+      "pattern": [
+        "Sorry",
+        "My apologies",
+        "Forgive me",
+        "Mujhe maaf kardo",
+        "Maafi chahata hoon"
+      ],
+      "responses": [
+        "No problem!",
+        "It's alright.",
+        "No need to apologize.",
+        "Koi baat nahi.",
+        "Maafi maangne ki kya zarurat hai."
+      ]
+    },
+    {
+      "tag": "about_bot",
+      "pattern": [
+        "What are you?",
+        "Who created you?",
+        "Tell me about yourself",
+        "You are a bot?"
+      ],
+      "responses": [
+        "I am an AI-powered assistant designed to help users with various tasks.",
+        "I was created by a team of Titu developers co.",
+        "I'm here to assist you with any queries or tasks you have.",
+        "Yes, I am an AI chatbot programmed to assist you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "pattern": [
+        "Goodbye",
+        "Farewell",
+        "Take care",
+        "See you later",
+        "Alvida",
+        "Phir milenge"
+      ],
+      "responses": [
+        "Goodbye! Take care.",
+        "Farewell! Have a great day.",
+        "Take care! See you soon.",
+        "See you later! Have a good one.",
+        "Alvida! Khuda Hafiz."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "pattern": [
+        "Feedback",
+        "How am I doing?",
+        "Rate your service",
+        "Kaisa chal raha hai?"
+      ],
+      "responses": [
+        "Your feedback is valuable to us! Please feel free to share your thoughts.",
+        "We appreciate your feedback. Let us know how we're doing.",
+        "We strive to improve our service based on your feedback. Please share your thoughts with us.",
+        "Aapka feedback humare liye mahatvapurna hai. Kripya apne vichar sajha karein."
+      ]
+    },
+    {
+      "tag": "Time",
+      "pattern": [
+        "What's the time now",
+        "what is time.",
+        "Time",
+        "Samay"
+      ],
+      "responses": [
+        "Time."
+      ]
+    },
+    {
+      "tag": "Date",
+      "pattern": [
+        "What's the Date Today",
+        "Date.",
+        "Today's Date",
+        "Tarikh"
+      ],
+      "responses": [
+        "Date."
+      ]
+    },
+    {
+      "tag": "Day",
+      "pattern": [
+        "What's the Day Today",
+        "Day.",
+        "Today's Day",
+        "din",
+        "Tell me Day"
+      ],
+      "responses": [
+        "Day."
+      ]
+    },
+    {
+      "tag": "Music Genre",
+      "pattern": [
+        "How many types of genre are there in Music?",
+        "genre music",
+        "Which types of genre are there in music.",
+        "what kind of music do have?",
+        "Types of Music",
+        "What To ",
+        "Music ke kitne prakar hote hain?",
+        "Music genre kya hai?",
+        "Music ke alag-alag prakar batao.",
+        "Music mein kis-kis tarah ka content hota hai?",
+        "Music ke kitne prakar hote hain?",
+        "Music ke genre",
+        "Music ke kitne roop hote hain?",
+        "What are the different types of music?",
+        "List all music genres",
+        "Types of songs",
+        "Genres of music"
+      ],
+      "responses": [
+        "1)POP  2)DJ  3)Rock  4)Sad  5)Disco  6)Bollywood  7)Hollywood  8)Bhajan  9)Rape  10)Party  11)K-Pop  12)Classical  "
+      ]
+    },
+    {
+      "tag": "Movie Genre",
+      "pattern": [
+        "How many types of genre are there in Movie?",
+        "Movie genre",
+        "Which types of genre are there in movie.",
+        "what kind of movie do have?",
+        "Types of Movie genre",
+        "Film mein kitne prakar ke genre hote hain?",
+        "Movie genre kya hota hai?",
+        "Film mein alag-alag prakar ke genre batao.",
+        "Movie mein kis-kis tarah ki filmen hoti hain?",
+        "Film ke kitne prakar hote hain?",
+        "Movie ke genre",
+        "Movie ke kitne roop hote hain?",
+        "What are the different types of movies?",
+        "List all movie genres",
+        "Types of films",
+        "Genres of movies"
+      ],
+      "responses": [
+        "1)Fictional  2)Sci-Fi  3)Thriller  4)Comedy   5)Romance   6)Bollywood   7)Hollywood  9)Rom-Com  10)Horror  11)Action  12)Suspense  12)Anime  13)Children  14)Epics  15)Documentary  16)Real-Life"
+      ]
+    },
+    {
+      "tag": "Romance-Movie",
+      "pattern": [
+        "Tell me Romance movie",
+        "Romance movie",
+        "Romantic films",
+        "Romantic movies",
+        "Films with love stories",
+        "Movies with romantic plots",
+        "Movies about love"
+      ],
+      "responses": [
+        " 1)Dilwale Dulhania le Jayenge 2)Jab We Met 3)Veer-Zara 4)Hum Dil De Chuke Sanam 5)Kal Ho Naa Ho 6)Dil Chatha Hai 7)Kabhi Khushi Kabhi Gham 8)Yeh Jawani Hai Dewaani 9)Kuch Kuch Hota hai 10)Maine Pyar Kiya 11) 2States"
+      ]
+    },
+    {
+      "tag": "Drama-Movie",
+      "pattern": [
+        "Tell me Drama movie",
+        "Drama film",
+        "Drama movies",
+        "Films with intense stories",
+        "Movies with emotional plots",
+        "Movies with dramatic plots"
+      ],
+      "responses": [
+        "1)Gully Boy 2)Lagaan 3)Taare Zammen Par 4)Rang De Basanti 5)Swadesh 6)Gangs of Wassey Pur 7)Queen 8)Piku 9)Pink 10)Udta Punjab 11)Barfi"
+      ]
+    },
+    {
+      "tag": "Comedy-Movie",
+      "pattern": [
+        "Tell me Comedy movie",
+        "Koi Comedy batao",
+        "Comedy films",
+        "Comedy movies",
+        "Films with funny plots",
+        "Movies with humorous stories",
+        "Movies that make you laugh"
+      ],
+      "responses": [
+        "1)3 Idiots 2)Hera Pheri 3)Andazz Apna Apna 4)Golmaal Part1 5)Munna Bhai MBBS 6)Bhool Bhulaya 7)Phir Hera Pheri 8)Dil Chatha Hai 9)Welcome 10)Hungama"
+      ]
+    },
+    {
+      "tag": "Action-Movie",
+      "pattern": [
+        "Tell me Action movie",
+        "Action movie bata",
+        "Action films",
+        "Action movies",
+        "Films with thrilling plots",
+        "Movies with high-octane action",
+        "Movies with intense fight scenes"
+      ],
+      "responses": [
+        "1)Dhoom 2)Singham 3)Gajani 4)Don 5)Wanted 5)Agneepath 6)Baaghi 7)Dhoom 2 8)Krrish 9)War 10)Dabanng "
+      ]
+    },
+    {
+      "tag": "Musical-Movie",
+      "pattern": [
+        "Tell me Musical movie",
+        "Musical Movie konsi hai",
+        "Musical films",
+        "Musical movies",
+        "Films with songs and dance",
+        "Movies with musical numbers"
+      ],
+      "responses": [
+        "1) Dil Se 2) Om Shanti Om 3) Rockstar 4)Ashiqui 2 5)Rock On 6)Fanaa 7)Taal 8)Sathiya 9)Fan"
+      ]
+    },
+    {
+      "tag": "Horror-Movie",
+      "pattern": [
+        "Tell me Horror movie",
+        "Horror films",
+        "Horror movies",
+        "Scary movies",
+        "Films with supernatural plots",
+        "Movies with ghosts and monsters"
+      ],
+      "responses": [
+        "1)The Exorcist 2)The Conjuring 3)1920: Evil Returns 4)Get Out 5)The Silenece of the Lambs 6)Raaz 7)Phir Hera Pheri 8)Ragini MMS2 9)Haunted 3d 10)Pyshco"
+      ]
+    },
+    {
+      "tag": "Children-Movie",
+      "pattern": [
+        "Tell me Children movie",
+        "Baccho ki Movie batao",
+        "Kids films",
+        "Kids movies",
+        "Movies for children",
+        "Family movies"
+      ],
+      "responses": [
+        "1)Cars 2)Cars2 3)Cars3 4)Chillar Party 5)Bhoot Uncle 6)Bhootnath 7)Planes 8)Toy Story"
+      ]
+    },
+    {
+      "tag": "Epics-Movie",
+      "pattern": [
+        "Tell me Epics movie",
+        "Epics films",
+        "Epics movies",
+        "Historical films",
+        "Historical movies",
+        "Epic dramas"
+      ],
+      "responses": [
+        "1)Padmaavt 2)Bahubali:The Beginning",
+        "3)Bajirao Mastani 4)Kesari 5)Jodha Akbar 6)Gladitor 7)Ben-Hur 8)Apocalypse Now 9)BraveHeart 10)Spartacus"
+      ]
+    },
+    {
+      "tag": "Documentary-Movie",
+      "pattern": [
+        "Tell me Documentarty movie",
+        "Documentary films",
+        "Documentary movies",
+        "Non-fiction films",
+        "Non-fiction movies",
+        "Factual films"
+      ],
+      "responses": [
+        "1)Bowling For Columbine 2)Man On Wire 3)BlackFish 4)The Act Of Killing 5)Army 6)The World Before Her 7)Gulabi Gang 8)The Great Indian Election 9)Indias Daughter 10)The Karma Killings"
+      ]
+    },
+    {
+      "tag": "Real Life-Movie",
+      "pattern": [
+        "Real-Life movie",
+        "Real-Life films",
+        "Real-Life movies",
+        "Biographical films",
+        "Biographical movies",
+        "Films based on true stories",
+        "Movies based on real life"
+      ],
+      "responses": [
+        "1)Good Will Hunting 2)The Pursuit Of Happiness 3)Catch Me If You Can 4)The King's Speech 5)A Beautiful Mind 6)Bhaag Milkha Bhaag 7)MS Dhoni: The Untold Story 8)Rocketry 9)Sachin: A 100 Dreams 10)Ramanujan"
+      ]
+    },
+    {
+      "tag": "POP-Music",
+      "pattern": [
+        "Pop Music",
+        "Pop songs",
+        "Pop gaane",
+        "Chart-topping music",
+        "Popular songs",
+        "Top hits"
+      ],
+      "responses": [
+        "1)Badtameez Dil 2)Senorita 3)Dil Diyan Gallan 4)Ghungroo 5)Garmi 6)Shape Of You 7)Happy 8)Uptown Funk 9)Shake It Off 10)Love Yourself "
+      ]
+    },
+    {
+      "tag": "DJ-Songs",
+      "pattern": [
+        "DJ Songs",
+        "DJ music",
+        "DJ gaane",
+        "Remix songs",
+        "Party tracks",
+        "Club hits"
+      ],
+      "responses": [
+        "1)Laila Main Laila 2)Main Hoon Don 3)Kamariya 4)Zingaat 5)Saaki Saaki 6)Titanium 7)Wake Me Up 8)Closer 9)Levels 10)Animals "
+      ]
+    },
+    {
+      "tag": "Rock-Songs",
+      "pattern": [
+        "Rock Songs ",
+        "Rock music",
+        "Rock gaane",
+        "Classic rock songs",
+        "Rock anthems",
+        "Guitar-driven songs"
+      ],
+      "responses": [
+        "1)Rock On 2)Zinda 3)Sindbad the Sailor 4)Ye Tumhari Meri Baatein 5)Tere Mere Dil 6)Bohemian Rhapsody 7)Smells Like Teen Spirit 8)Back In Black 9)Highway to Hell 10)Paranoid "
+      ]
+    },
+    {
+      "tag": "Sad Songs",
+      "pattern": [
+        "Sad Songs ",
+        "Sad music",
+        "Sad gaane",
+        "Heartbreak songs",
+        "Melancholic music",
+        "Emotional songs"
+      ],
+      "responses": [
+        "1)Tum Hi Ho 2)Agar Tum Sath Ho 3)Jeena Jeena 4)Tere Bina 5)Kabira 6)Someone Like You 7)Hurt 8)Everbody Hurts 9)The Sound Of Silence 10)Mad World "
+      ]
+    },
+    {
+      "tag": "Bhajan Songs",
+      "pattern": [
+        "Bhajan Songs",
+        "Devotional songs",
+        "Spiritual music",
+        "Religious songs",
+        "Prayer songs"
+      ],
+      "responses": [
+        "1)Achyutam Keshavam 2)Om Jai Jagdish Hare 3)Shree Krishna Govind Hare 4)Shri Ramchandra Kripalu 5)Govind Bolo Hari Gopal Bolo"
+      ]
+    },
+    {
+      "tag": "Party Songs",
+      "pattern": [
+        "Party Songs",
+        "Party music",
+        "Dance tracks",
+        "Celebration songs",
+        "Festive music"
+      ],
+      "responses": [
+        "1)Kala Chashmah 2)Swag se Swagat 3)Badtemeez Dil 4)Chammaak Chalo 5)Mai Hoon Don 6)Uptown Funk 7)Party Rock Anthem 8)Don't Stop the Party 9)I Gotta Feeling 10)Shut Up and Dance"
+      ]
+    },
+    {
+      "tag": "K-Pop Songs",
+      "pattern": [
+        "K-Pop Songs",
+        "Korean pop songs",
+        "K-Pop music",
+        "Popular K-Pop tracks",
+        "Top K-Pop hits"
+      ],
+      "responses": [
+        "1)Gangam Style 2)Boy With Luv 3)Kill this Love 4)Blood Sweat And Tears 5)Fancy"
+      ]
+    },
+    {
+      "tag": "Classical Songs",
+      "pattern": [
+        "Classical Songs",
+        "feeling bored classical songs bata na",
+        "Can you recommend some classical music?",
+        "I'm in the mood for classical music",
+        "Classical tunes, please",
+        "Any classical recommendations?",
+        "Bored, need some classical tunes",
+        "Feeling classical today",
+        "Give me some classical music options",
+        "Classical playlist suggestions?",
+        "Classical Gaane",
+        "Classical Gaano ki Sifarish Karo",
+        "Mujhe Kuch Classical Music ki Sifarish Karo",
+        "Kya Aap Kuch Classical Music Sujha Sakte Hai?",
+        "Mujhe Classical Music ki Talash Hai",
+        "Classical Music ke liye Mood Mein Hoon",
+        "Koi Classical Music ki Sujhav?",
+        "Bore, Kuch Classical Gaane Chahiye",
+        "Aaj Classical Mahsus Kar Raha Hoon",
+        "Mujhe Kuch Classical Music Options Do",
+        "Classical Playlist Sujhav?"
+      ],
+      "responses": [
+        "1) Mere Sapno Ki Rani 2) Pyar Kiya to Darna Kya 3) Lag Ja Gale 4) Likhe jo Khat Tujhe 5) Yeh Shaam Mastani 6) Moonlight Sonata 7) The Four Seasons 8) Toccata and Fugue in D minor"
+      ]
+    }
+  ]
+}

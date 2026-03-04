@@ -1,0 +1,13 @@
+torch
+numpy
+nltk
+flask
+pyttsx3
+SpeechRecognition
+pyaudio
+wikipedia
+pywhatkit
+Pillow
+duckduckgo-search
+google-generativeai
+python-dotenv
