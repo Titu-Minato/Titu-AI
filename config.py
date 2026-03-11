@@ -12,6 +12,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Paths
 INTENTS_FILE = os.path.join(BASE_DIR, "data", "intents.json")
 MODEL_FILE = os.path.join(BASE_DIR, "models", "Traindata.pth")
+SMART_MODEL_FILE = os.path.join(BASE_DIR, "models", "smart_model.pkl")
+MEMORY_DB_PATH = os.path.join(BASE_DIR, "data", "memory.db")
 
 # Training
 NUM_EPOCHS = 1000
@@ -34,5 +36,8 @@ FLASK_DEBUG = False
 # Bot
 BOT_NAME = "Titu"
 
-# Gemini API
+# Automation (set False to disable PC control when running as web server)
+ENABLE_AUTOMATION = True
+
+# Gemini API (kept as a silent backup; works even if key is empty offline)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")

@@ -11,3 +11,7 @@ Pillow
 duckduckgo-search
 google-generativeai
 python-dotenv
+scikit-learn
+scipy
+pyautogui
+psutil

@@ -2,8 +2,9 @@
 Titu AI — Entry Point
 Modes:
     python main.py          → Launch Jarvis web UI (default)
-    python main.py --train  → Train the neural-net model
+    python main.py --train  → Train both models (PyTorch + SmartNLP)
     python main.py --cli    → Text-only CLI chat
+    python main.py --agent  → Pure background agent mode (real Jarvis)
 """
 import sys
 import os
@@ -166,6 +167,20 @@ def run_web():
         )
         return jsonify({"reply": result})
 
+    # ── Memory API ────────────────────────────────────────────────
+    @app.route("/api/memory", methods=["GET"])
+    def get_memory():
+        import tools.memory as mem
+        facts = mem.get_all_facts("default")
+        recent = mem.get_recent_conversations("default", days=7, limit=20)
+        return jsonify({"facts": facts, "recent": recent})
+
+    @app.route("/api/memory/clear", methods=["POST"])
+    def clear_memory_route():
+        import tools.memory as mem
+        mem.clear_memory("default")
+        return jsonify({"status": "cleared"})
+
     print(f"\n  ╔══════════════════════════════════════╗")
     print(f"  ║   TITU AI — Jarvis Interface         ║")
     print(f"  ║   http://localhost:{cfg.FLASK_PORT}              ║")
@@ -198,8 +213,23 @@ def run_cli():
         print(f"Titu > {reply}\n")
 
 
+def run_agent():
+    """Launch Titu as a pure background agent (real Jarvis mode, no web UI)."""
+    from core.agent import TituAgent
+    agent = TituAgent()
+    agent.start()
+    print("  Agent running. Press Ctrl+C to stop.")
+    try:
+        import time
+        while True:
+            time.sleep(1)
+    except KeyboardInterrupt:
+        agent.stop()
+        print("\n  Titu stopped. Goodbye!")
+
+
 def run_train():
-    """Train the model."""
+    """Train both the PyTorch and SmartNLP models."""
     from core.trainer import train
     train()
 
@@ -211,5 +241,7 @@ if __name__ == "__main__":
         run_train()
     elif "--cli" in args:
         run_cli()
+    elif "--agent" in args:
+        run_agent()
     else:
         run_web()

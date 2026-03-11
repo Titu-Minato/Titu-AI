@@ -99,8 +99,21 @@ def train():
         "tags": tags,
     }
     torch.save(data, cfg.MODEL_FILE)
-    print(f"✓ Model saved to {cfg.MODEL_FILE}")
+    print(f"  ✓ PyTorch model saved to {cfg.MODEL_FILE}")
+
+    # Also train the smart TF-IDF model
+    train_smart()
+
+
+def train_smart():
+    """Train the TF-IDF SmartNLP model from intents.json."""
+    from core.smart_nlp import SmartNLP
+    SmartNLP.train(
+        intents_path=cfg.INTENTS_FILE,
+        save_path=cfg.SMART_MODEL_FILE,
+    )
 
 
 if __name__ == "__main__":
     train()
+    train_smart()
